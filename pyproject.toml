@@ -1,9 +1,9 @@
 [project]
-name = "starlette-mcp-sse"
+name = "iflow-mcp_panz2018_starlette-mcp-sse"
 version = "0.1.0"
 description = "A working example to create a starlette server with SSE-based MCP support"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
     "httpx>=0.28.1",
     "mcp[cli]>=1.3.0",
